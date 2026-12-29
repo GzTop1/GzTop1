@@ -5,7 +5,8 @@
 ### Database & Full Stack · Banco de Dados e Full Stack
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-D00000?style=for-the-badge)](https://www.linkedin.com/in/geziel-andrade)
-[![Email](https://img.shields.io/badge/Email-FFBA08?style=for-the-badge&logo=gmail&logoColor=black)](mailto:gezielandrade2005@gmail.com)
+
+📧 `gezielandrade2005@gmail.com`
 
 </div>
 
