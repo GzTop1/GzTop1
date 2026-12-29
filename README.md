@@ -26,6 +26,22 @@ Olá, sou o Geziel. Tenho mais de 1 ano e meio de experiência no setor administ
 
 ---
 
+### 🚀 Projects · Projetos
+
+**[Network Failure Predictor · Preditor de Falhas na Rede](https://github.com/GzTop1/Redes-Projeto)** (team project · projeto em equipe)
+
+🇺🇸 Uses public ping measurements from RIPE Atlas to predict whether the next reading of a network path will be OK, at RISK or FAILING. I worked on the data ingestion notebook and on the task for the final tree model and test.
+
+🇧🇷 Usa medições públicas de ping do RIPE Atlas para prever se a próxima medição de um caminho da internet será OK, RISCO ou FALHA. Participei do notebook de ingestão de dados e da tarefa da árvore final e teste.
+
+**[Tree, forest or boosting? · Árvore, floresta ou boosting?](https://github.com/akemiizinh4/arvore-floresta-boosting)** (co-author · coautor)
+
+🇺🇸 A team study comparing tree-based machine learning models.
+
+🇧🇷 Estudo em equipe que compara modelos de machine learning baseados em árvores.
+
+---
+
 ### Tech stack · Tecnologias
 
 <div align="center">
